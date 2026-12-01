@@ -43,11 +43,11 @@ crypto pki certificate map VPN-PEER6 10
  subject-name eq <IPSEC-PEER6-SUBJECT-DN>
  issuer-name eq <IPSEC-PEER6-ISSUER-DN>
 !
-! IKEv2 proposal. GCM provides authenticated encryption; no separate
-! integrity transform is configured for AES-GCM.
+! IKEv2 uses the SHA-384 PRF. GCM provides authenticated encryption, so no
+! separate integrity transform is configured for AES-GCM.
 crypto ikev2 proposal IKE2-PROP
  encryption aes-gcm-256
- prf sha256
+ prf sha384
  group 19
 !
 crypto ikev2 policy IKE2-POLICY

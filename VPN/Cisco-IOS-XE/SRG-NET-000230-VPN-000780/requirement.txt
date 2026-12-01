@@ -1,0 +1,1 @@
+The Cisco IOS-XE VPN router must be configured to use FIPS-validated SHA-2 at 384 bits or higher for Internet Key Exchange (IKE).

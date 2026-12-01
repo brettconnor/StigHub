@@ -1,0 +1,1 @@
+The assessed Cisco IOS-XE VPN router provides site-to-site IPsec connectivity between routers and does not provide Always On VPN connections for remote-computing clients. Therefore, this requirement is outside the product's assessment scope.

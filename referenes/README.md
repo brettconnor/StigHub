@@ -8,11 +8,17 @@ testing, stock availability, or a fielding approval.
 
 ## IKEv2 protocol reference
 
+- [Always On remote-access VPN examples](./always-on-remote-vpn.md)
+  — managed Windows and Cisco Secure Client patterns for automatic
+  connection, reconnect, and fail-closed internet access.
 - [IKEv2 Packet Exchange and Protocol-Level Debugging](./IKEv2-packet-exchange.md)
   — Cisco's IKEv1/IKEv2 exchange comparison and terminology.
 - [IOS-XE IKEv2 session termination](./iosxe-ikev2-session-termination.md)
   — periodic DPD for site-to-site peer sessions, Child-SA teardown, and
   the distinction from forwarded inner TCP connections.
+- [IOS-XE IKEv2 SHA-384](./iosxe-ikev2-sha384.md)
+  — SHA-384 PRF configuration for SRG-NET-000230-VPN-000780 and the
+  separate AEAD integrity behavior of AES-GCM.
 - [IOS-XE VPN router service inventory — draft](./iosxe-service-inventory-matrix.md)
   — proposed service review matrix, evidence and unresolved platform coverage.
 - [IOS-XE IPsec anti-replay](./iosxe-ipsec-anti-replay.md)

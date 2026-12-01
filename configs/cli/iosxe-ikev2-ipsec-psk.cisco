@@ -9,11 +9,11 @@
 ! an approved alternative to dynamic neighbor discovery; PMTU may fail.
 ! IPv4 ARP is Layer 2 and is not filtered by these IP ACLs.
 !
-! IKEv2 proposal. GCM provides authenticated encryption; no separate
-! integrity transform is configured for AES-GCM.
+! IKEv2 uses the SHA-384 PRF. GCM provides authenticated encryption, so no
+! separate integrity transform is configured for AES-GCM.
 crypto ikev2 proposal IKE2-PROP
  encryption aes-gcm-256
- prf sha256
+ prf sha384
  group 19
 !
 crypto ikev2 policy IKE2-POLICY
