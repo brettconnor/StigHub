@@ -1,0 +1,1 @@
+For a platform and release covered by the matching Cisco FIPS compliance letter, the operator accepts Cisco's attestation that applicable IPsec cryptographic algorithms are handled within the validated modules as the assessment basis. NIST CMVP certificate #5356 lists a validated Counter DRBG for the IOS Common Cryptographic Module.

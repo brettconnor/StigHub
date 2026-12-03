@@ -1,0 +1,1 @@
+The Cisco IOS-XE VPN router must generate unique session identifiers using FIPS-validated Random Number Generator (RNG) based on the Deterministic Random Bit Generators (DRBG) algorithm.

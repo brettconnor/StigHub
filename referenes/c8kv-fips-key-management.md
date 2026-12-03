@@ -1,7 +1,7 @@
 # IOS-XE FIPS evidence for VPN private-key management
 
-Reviewed **23 November 2026** for SRG-NET-000165-VPN-000570 and
-SRG-NET-000230-VPN-000770.
+Reviewed **3 December 2026** for SRG-NET-000165-VPN-000570,
+SRG-NET-000230-VPN-000770, and SRG-NET-000234-VPN-000810.
 
 The operator states that VPN-capable Cisco IOS-XE router families have
 family/release-specific compliance letters identifying the same applicable
@@ -73,6 +73,18 @@ NIST's approved-mode CMVP validation. `show version` and the targeted
 configuration checks in the product record identify the device software and
 configured mechanisms; they are not substitutes for the matching product
 letter or proof of the live device's operating state.
+
+## SRG-NET-000234-VPN-000810 application
+
+NIST CMVP #5356 lists Counter DRBG among the IC2M module's validated
+algorithms. Its [security policy](https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5356.pdf)
+describes AES-256 CTR_DRBG. Cisco's matching platform/release compliance
+letter maps IPsec services to validated modules. The operator accepts this
+attestation and module validation as the basis for `Met`; the separate
+platform/release evidence workstream handles the exact device mapping.
+The letter does not specifically identify the session-identifier generation
+path. A `show version` result identifies software and hardware; it does not
+prove the RNG source, identifier uniqueness, or approved operation.
 
 Sources:
 

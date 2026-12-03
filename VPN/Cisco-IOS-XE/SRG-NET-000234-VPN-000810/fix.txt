@@ -1,0 +1,1 @@
+Use a Cisco IOS-XE platform and release covered by a matching Cisco FIPS compliance letter and operate its validated cryptographic module in accordance with the applicable security policy.
